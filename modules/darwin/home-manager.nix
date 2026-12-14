@@ -29,6 +29,7 @@ in
     ];
     onActivation.cleanup = "uninstall";
     onActivation.autoUpdate = true;
+    onActivation.upgrade = true;
 
     # These app IDs are from using the mas CLI app
     # mas = mac app store
