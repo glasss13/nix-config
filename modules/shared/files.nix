@@ -6,6 +6,10 @@ let
   xdg_stateHome = "${homeDirectory}/.local/state";
 in
 {
+  "${homeDirectory}/.codex/AGENTS.md".source = ./config/AGENTS.md;
+  "${homeDirectory}/.claude/CLAUDE.md".source = ./config/AGENTS.md;
+  "${homeDirectory}/.gemini/AGENTS.md".source = ./config/AGENTS.md;
+
   "${xdg_configHome}/nvim" = {
     source = ./config/nvim;
     recursive = true;
