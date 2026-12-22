@@ -11,4 +11,11 @@ in
   #   recursive = true;
   #   executable = true;
   # };
+
+  # /etc/zshenv from nix-darwin resets PATH, and only interactive shells read .zshrc.
+  "${homeDirectory}/.zshenv" = {
+    text = ''
+      [[ ":$PATH:" == *":$HOME/.local/bin:"* ]] || export PATH="$HOME/.local/bin:$HOME/.bun/bin:$PATH"
+    '';
+  };
 }
