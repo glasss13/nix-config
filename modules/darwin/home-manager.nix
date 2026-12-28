@@ -17,11 +17,18 @@ in
 
   homebrew = {
     enable = true;
-    taps = [{
-      name = "glasss13/alttab2";
-      clone_target = "https://github.com/glasss13/alttab2.git";
-      trusted = true;
-    }];
+    taps = [
+      {
+        name = "glasss13/alttab2";
+        clone_target = "https://github.com/glasss13/alttab2.git";
+        trusted = true;
+      }
+      {
+        name = "glasss13/screenshot";
+        clone_target = "https://github.com/glasss13/screenShot.git";
+        trusted = true;
+      }
+    ];
     casks = pkgs.callPackage ./casks.nix { };
     brews = [
       "mysql"
