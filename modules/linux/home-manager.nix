@@ -8,6 +8,7 @@ in
   home = {
     enableNixpkgsReleaseCheck = false;
     username = "${user}";
+    sessionPath = [ "$HOME/.local/bin" ];
     packages = pkgs.callPackage ./packages.nix { };
     file = shared-files // import ./files.nix { inherit user homeDirectory config pkgs; };
     inherit homeDirectory;
