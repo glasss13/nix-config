@@ -17,11 +17,18 @@ in
 
   homebrew = {
     enable = true;
-    taps = [{
-      name = "glasss13/alttab2";
-      clone_target = "https://github.com/glasss13/alttab2.git";
-      trusted = true;
-    }];
+    taps = [
+      {
+        name = "glasss13/alttab2";
+        clone_target = "https://github.com/glasss13/alttab2.git";
+        trusted = true;
+      }
+      {
+        name = "glasss13/screenshot";
+        clone_target = "https://github.com/glasss13/screenShot.git";
+        trusted = true;
+      }
+    ];
     casks = pkgs.callPackage ./casks.nix { };
     brews = [
       "mysql"
@@ -29,6 +36,7 @@ in
     ];
     onActivation.cleanup = "uninstall";
     onActivation.autoUpdate = true;
+    onActivation.upgrade = true;
 
     # These app IDs are from using the mas CLI app
     # mas = mac app store

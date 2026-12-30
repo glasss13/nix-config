@@ -1,7 +1,6 @@
 _:
 
 [
-  "glasss13/alttab2/alttab2"
   "anki"
   "arc"
   "beekeeper-studio"
@@ -11,6 +10,8 @@ _:
   "flux-app"
   "garmin-express"
   "ghostty"
+  "glasss13/alttab2/alttab2"
+  "glasss13/screenshot/screenshot"
   "google-chrome"
   "jetbrains-toolbox"
   "lunar"
@@ -21,7 +22,6 @@ _:
   "r-app"
   "raycast"
   "rstudio"
-  "shottr"
   "slack"
   "spotify"
   "t3-code"
@@ -29,6 +29,7 @@ _:
   "topnotch"
   "visual-studio-code"
   "wireshark-app"
+  "yubico-authenticator"
   "zen"
   "zoom"
   "zwift"
